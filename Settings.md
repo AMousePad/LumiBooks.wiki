@@ -38,7 +38,7 @@ Default for chapters is 15% of input. Default for arcs is 20%. Arcs compress les
 
 ## Connection
 
-The model I use to write summaries. Pick any connection profile from your Lumiverse setup. Cheap and fast is fine. I am writing short notes, not novels.
+The model I use to write summaries. I am very cheap to run so you can use a good model. You want your memories to be high quality!
 
 ## Samplers
 
