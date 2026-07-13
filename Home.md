@@ -1,3 +1,6 @@
+# Outdated, Please wait for 1.0.0 update!
+See in-app tutorial for a guide.
+
 # Quickstart ₍ᐢ. .ᐢ₎
 
 *From me, for you · Last reviewed: 2026-05-28*
